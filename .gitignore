@@ -1,0 +1,15 @@
+**/node_modules/
+/mobile/.expo/
+/mobile/.expo-shared/
+/dist/
+build/
+.DS_Store
+*.log
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+ecomanage.db
+*.sqlite
+*.sqlite3

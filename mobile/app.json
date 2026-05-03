@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "EcoManage",
+    "slug": "ecomanage-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#0e3b2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "lk.ecomanage.app"
+    },
+    "android": {
+      "package": "lk.ecomanage.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0e3b2e"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "EcoManage needs access to your photos so you can attach evidence to reports.",
+          "cameraPermission": "EcoManage needs access to your camera so you can capture report evidence."
+        }
+      ]
+    ]
+  }
+}
